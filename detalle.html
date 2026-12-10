@@ -1,0 +1,498 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Fichas técnicas y precios de los videojuegos de RIOD GAMES: tráiler oficial, desarrollador, género, plataformas y clasificación ESRB.">
+    <title>RIOD GAMES - Ficha Técnica</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+    <header>
+        <img src="img/logo.png" alt="Logo RIOD GAMES" class="header-logo">
+        <h1>RIOD GAMES</h1>
+    </header>
+
+    <!-- Barra móvil: menú ☰ + botón de carrito siempre visible -->
+    <div class="barra-movil">
+        <button type="button" class="hamburguesa" id="btnMenu" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu">☰</button>
+        <button type="button" class="btn-carrito btn-carrito-movil" aria-label="Abrir carrito de compras">
+            <i class="fa-solid fa-cart-shopping"></i> <span class="carrito-cant oculto">0</span>
+        </button>
+    </div>
+
+    <nav class="menu" id="menu">
+        <a href="index.html">Inicio</a>
+        <a href="listado.html">Tienda</a>
+        <a href="detalle.html" class="active">Ficha Técnica</a>
+        <a href="nosotros.html">Nosotros</a>
+        <!-- Botón de compra en la barra de navegación -->
+        <button type="button" class="btn-carrito btn-carrito-nav" aria-label="Abrir carrito de compras">
+            <i class="fa-solid fa-cart-shopping"></i> Carrito
+            <span class="carrito-cant oculto">0</span>
+            <span class="carrito-total"></span>
+        </button>
+    </nav>
+
+    <main>
+
+        
+        <section id="inicio-fichas" class="platforms-bar-section">
+            <h2><i class="fa-solid fa-book-open"></i> Fichas Técnicas y Precios</h2>
+            <p>Elige un juego para ver su tráiler, su precio y toda su información, y agrégalo a tu carrito.</p>
+            <div class="platforms-grid">
+                <a href="#cyberpunk-2077" class="platform-card">
+                    <img src="img/Cyberpunk_2077.png" alt="Carátula de Cyberpunk 2077" class="img-circular" loading="lazy">
+                    <span>Cyberpunk 2077</span>
+                </a>
+                <a href="#zelda" class="platform-card">
+                    <img src="img/zelda.png" alt="Carátula de The Legend of Zelda: Tears of the Kingdom" class="img-circular" loading="lazy">
+                    <span>Zelda: Tears of the Kingdom</span>
+                </a>
+                <a href="#elden-ring" class="platform-card">
+                    <img src="img/eldenring.png" alt="Carátula de Elden Ring" class="img-circular" loading="lazy">
+                    <span>Elden Ring</span>
+                </a>
+                <a href="#god-of-war" class="platform-card">
+                    <img src="img/god of war ragnarok.jpeg" alt="Carátula de God of War Ragnarök" class="img-circular" loading="lazy">
+                    <span>God of War Ragnarök</span>
+                </a>
+                <a href="#red-dead-redemption-2" class="platform-card">
+                    <img src="img/red dead redemption 2.jpeg" alt="Carátula de Red Dead Redemption 2" class="img-circular" loading="lazy">
+                    <span>Red Dead Redemption 2</span>
+                </a>
+                <a href="#hollow-knight" class="platform-card">
+                    <img src="img/hollow knight.jpeg" alt="Carátula de Hollow Knight" class="img-circular" loading="lazy">
+                    <span>Hollow Knight</span>
+                </a>
+                <a href="#ea-sports-fc-24" class="platform-card">
+                    <img src="img/ea sport 2024.jpeg" alt="Carátula de EA SPORTS FC 24" class="img-circular" loading="lazy">
+                    <span>EA SPORTS FC 24</span>
+                </a>
+                <a href="#gta-v" class="platform-card">
+                    <img src="img/gta v.jpeg" alt="Carátula de Grand Theft Auto V" class="img-circular" loading="lazy">
+                    <span>GTA V</span>
+                </a>
+                <a href="#minecraft" class="platform-card">
+                    <img src="img/micrefat.jpeg" alt="Carátula de Minecraft" class="img-circular" loading="lazy">
+                    <span>Minecraft</span>
+                </a>
+                <a href="#resident-evil-4" class="platform-card">
+                    <img src="img/resident 4 remake.jpeg" alt="Carátula de Resident Evil 4 Remake" class="img-circular" loading="lazy">
+                    <span>Resident Evil 4 Remake</span>
+                </a>
+            </div>
+        </section>
+
+        <!-- Cyberpunk 2077 -->
+        <section id="cyberpunk-2077">
+            <h2><i class="fa-solid fa-circle-info"></i> Ficha Técnica: Cyberpunk 2077</h2>
+
+            <div class="hero-buttons" style="justify-content: flex-start; align-items: center; margin-bottom: 15px;">
+                <img src="img/Cyberpunk_2077.png" alt="Carátula de Cyberpunk 2077" class="img-circular" style="margin: 0;" loading="lazy">
+                <div class="precio-box" data-precio-id="cyberpunk-2077"></div>
+            </div>
+
+            <article>
+                <h3><i class="fa-brands fa-youtube"></i> Tráiler Oficial</h3>
+                <button type="button" class="btn-secondary btn-mini btn-trailer" data-video="video-cyberpunk-2077" style="margin: 0 0 12px;">Ocultar tráiler</button>
+                <div id="video-cyberpunk-2077">
+                <iframe
+                    src="https://www.youtube.com/embed/8X2kIfS6fb8"
+                    title="Cyberpunk 2077 — Official E3 2018 Trailer"
+                    loading="lazy"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    referrerpolicy="strict-origin-when-cross-origin"
+                    allowfullscreen>
+                </iframe>
+                </div>
+            </article>
+
+            <article>
+                <h3><i class="fa-solid fa-list"></i> Información del Juego</h3>
+                <ul>
+                    <li><i class="fa-solid fa-code"></i> <strong>Desarrollador:</strong> CD Projekt Red</li>
+                    <li><i class="fa-solid fa-tag"></i> <strong>Género:</strong> RPG / Acción en mundo abierto</li>
+                    <li><i class="fa-solid fa-display"></i> <strong>Plataformas:</strong> PC, PlayStation 5, Xbox Series X</li>
+                    <li><i class="fa-solid fa-shield-halved"></i> <strong>Clasificación:</strong> ESRB M (Mature 17+)</li>
+                </ul>
+            </article>
+
+            <div class="hero-buttons" style="justify-content: flex-start;">
+                <a href="#inicio-fichas" class="btn-secondary"><i class="fa-solid fa-arrow-up"></i> Volver al índice</a>
+                <a href="listado.html" class="btn-secondary"><i class="fa-solid fa-store"></i> Volver a la tienda</a>
+            </div>
+        </section>
+
+        
+        <section id="zelda">
+            <h2><i class="fa-solid fa-circle-info"></i> Ficha Técnica: The Legend of Zelda: Tears of the Kingdom</h2>
+
+            <div class="hero-buttons" style="justify-content: flex-start; align-items: center; margin-bottom: 15px;">
+                <img src="img/zelda.png" alt="Carátula de The Legend of Zelda: Tears of the Kingdom" class="img-circular" style="margin: 0;" loading="lazy">
+                <div class="precio-box" data-precio-id="zelda"></div>
+            </div>
+
+            <article>
+                <h3><i class="fa-brands fa-youtube"></i> Tráiler Oficial</h3>
+                <button type="button" class="btn-secondary btn-mini btn-trailer" data-video="video-zelda" style="margin: 0 0 12px;">Ocultar tráiler</button>
+                <div id="video-zelda">
+                <iframe
+                    src="https://www.youtube.com/embed/Le89miKbEn4"
+                    title="The Legend of Zelda: Tears of the Kingdom - Official Trailer"
+                    loading="lazy"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    referrerpolicy="strict-origin-when-cross-origin"
+                    allowfullscreen>
+                </iframe>
+                </div>
+            </article>
+
+            <article>
+                <h3><i class="fa-solid fa-list"></i> Información del Juego</h3>
+                <ul>
+                    <li><i class="fa-solid fa-code"></i> <strong>Desarrollador:</strong> Nintendo EPD</li>
+                    <li><i class="fa-solid fa-tag"></i> <strong>Género:</strong> Aventura / Acción en mundo abierto</li>
+                    <li><i class="fa-solid fa-display"></i> <strong>Plataformas:</strong> Nintendo Switch</li>
+                    <li><i class="fa-solid fa-shield-halved"></i> <strong>Clasificación:</strong> ESRB E10+ (Everyone 10+)</li>
+                </ul>
+            </article>
+
+            <div class="hero-buttons" style="justify-content: flex-start;">
+                <a href="#inicio-fichas" class="btn-secondary"><i class="fa-solid fa-arrow-up"></i> Volver al índice</a>
+                <a href="listado.html" class="btn-secondary"><i class="fa-solid fa-store"></i> Volver a la tienda</a>
+            </div>
+        </section>
+
+       
+        <section id="elden-ring">
+            <h2><i class="fa-solid fa-circle-info"></i> Ficha Técnica: Elden Ring</h2>
+
+            <div class="hero-buttons" style="justify-content: flex-start; align-items: center; margin-bottom: 15px;">
+                <img src="img/eldenring.png" alt="Carátula de Elden Ring" class="img-circular" style="margin: 0;" loading="lazy">
+                <div class="precio-box" data-precio-id="elden-ring"></div>
+            </div>
+
+            <article>
+                <h3><i class="fa-brands fa-youtube"></i> Tráiler Oficial</h3>
+                <button type="button" class="btn-secondary btn-mini btn-trailer" data-video="video-elden-ring" style="margin: 0 0 12px;">Ocultar tráiler</button>
+                <div id="video-elden-ring">
+                <iframe
+                    src="https://www.youtube.com/embed/E3Huy2cdih0"
+                    title="Elden Ring - Official Gameplay Trailer"
+                    loading="lazy"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    referrerpolicy="strict-origin-when-cross-origin"
+                    allowfullscreen>
+                </iframe>
+                </div>
+            </article>
+
+            <article>
+                <h3><i class="fa-solid fa-list"></i> Información del Juego</h3>
+                <ul>
+                    <li><i class="fa-solid fa-code"></i> <strong>Desarrollador:</strong> FromSoftware</li>
+                    <li><i class="fa-solid fa-tag"></i> <strong>Género:</strong> Soulslike / Action RPG</li>
+                    <li><i class="fa-solid fa-display"></i> <strong>Plataformas:</strong> PC, PlayStation 4/5, Xbox One/Series X</li>
+                    <li><i class="fa-solid fa-shield-halved"></i> <strong>Clasificación:</strong> ESRB M (Mature 17+)</li>
+                </ul>
+            </article>
+
+            <div class="hero-buttons" style="justify-content: flex-start;">
+                <a href="#inicio-fichas" class="btn-secondary"><i class="fa-solid fa-arrow-up"></i> Volver al índice</a>
+                <a href="listado.html" class="btn-secondary"><i class="fa-solid fa-store"></i> Volver a la tienda</a>
+            </div>
+        </section>
+
+        
+        <section id="god-of-war">
+            <h2><i class="fa-solid fa-circle-info"></i> Ficha Técnica: God of War Ragnarök</h2>
+
+            <div class="hero-buttons" style="justify-content: flex-start; align-items: center; margin-bottom: 15px;">
+                <img src="img/god of war ragnarok.jpeg" alt="Carátula de God of War Ragnarök" class="img-circular" style="margin: 0;" loading="lazy">
+                <div class="precio-box" data-precio-id="god-of-war"></div>
+            </div>
+
+            <article>
+                <h3><i class="fa-brands fa-youtube"></i> Tráiler Oficial</h3>
+                <button type="button" class="btn-secondary btn-mini btn-trailer" data-video="video-god-of-war" style="margin: 0 0 12px;">Ocultar tráiler</button>
+                <div id="video-god-of-war">
+                <iframe
+                    src="https://www.youtube.com/embed/hfJ4Km46A-0"
+                    title="God of War Ragnarök - Official Story Trailer"
+                    loading="lazy"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    referrerpolicy="strict-origin-when-cross-origin"
+                    allowfullscreen>
+                </iframe>
+                </div>
+            </article>
+
+            <article>
+                <h3><i class="fa-solid fa-list"></i> Información del Juego</h3>
+                <ul>
+                    <li><i class="fa-solid fa-code"></i> <strong>Desarrollador:</strong> Santa Monica Studio</li>
+                    <li><i class="fa-solid fa-tag"></i> <strong>Género:</strong> Acción / Aventura</li>
+                    <li><i class="fa-solid fa-display"></i> <strong>Plataformas:</strong> PC, PlayStation 4, PlayStation 5</li>
+                    <li><i class="fa-solid fa-shield-halved"></i> <strong>Clasificación:</strong> ESRB M (Mature 17+)</li>
+                </ul>
+            </article>
+
+            <div class="hero-buttons" style="justify-content: flex-start;">
+                <a href="#inicio-fichas" class="btn-secondary"><i class="fa-solid fa-arrow-up"></i> Volver al índice</a>
+                <a href="listado.html" class="btn-secondary"><i class="fa-solid fa-store"></i> Volver a la tienda</a>
+            </div>
+        </section>
+
+        
+        <section id="red-dead-redemption-2">
+            <h2><i class="fa-solid fa-circle-info"></i> Ficha Técnica: Red Dead Redemption 2</h2>
+
+            <div class="hero-buttons" style="justify-content: flex-start; align-items: center; margin-bottom: 15px;">
+                <img src="img/red dead redemption 2.jpeg" alt="Carátula de Red Dead Redemption 2" class="img-circular" style="margin: 0;" loading="lazy">
+                <div class="precio-box" data-precio-id="red-dead-redemption-2"></div>
+            </div>
+
+            <article>
+                <h3><i class="fa-brands fa-youtube"></i> Tráiler Oficial</h3>
+                <button type="button" class="btn-secondary btn-mini btn-trailer" data-video="video-red-dead-redemption-2" style="margin: 0 0 12px;">Ocultar tráiler</button>
+                <div id="video-red-dead-redemption-2">
+                <iframe
+                    src="https://www.youtube.com/embed/gmA6MrX81z4"
+                    title="Red Dead Redemption 2 - Official Launch Trailer"
+                    loading="lazy"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    referrerpolicy="strict-origin-when-cross-origin"
+                    allowfullscreen>
+                </iframe>
+                </div>
+            </article>
+
+            <article>
+                <h3><i class="fa-solid fa-list"></i> Información del Juego</h3>
+                <ul>
+                    <li><i class="fa-solid fa-code"></i> <strong>Desarrollador:</strong> Rockstar Games</li>
+                    <li><i class="fa-solid fa-tag"></i> <strong>Género:</strong> Mundo Abierto / Acción</li>
+                    <li><i class="fa-solid fa-display"></i> <strong>Plataformas:</strong> PC, PlayStation 4, Xbox One</li>
+                    <li><i class="fa-solid fa-shield-halved"></i> <strong>Clasificación:</strong> ESRB M (Mature 17+)</li>
+                </ul>
+            </article>
+
+            <div class="hero-buttons" style="justify-content: flex-start;">
+                <a href="#inicio-fichas" class="btn-secondary"><i class="fa-solid fa-arrow-up"></i> Volver al índice</a>
+                <a href="listado.html" class="btn-secondary"><i class="fa-solid fa-store"></i> Volver a la tienda</a>
+            </div>
+        </section>
+
+        
+        <section id="hollow-knight">
+            <h2><i class="fa-solid fa-circle-info"></i> Ficha Técnica: Hollow Knight</h2>
+
+            <div class="hero-buttons" style="justify-content: flex-start; align-items: center; margin-bottom: 15px;">
+                <img src="img/hollow knight.jpeg" alt="Carátula de Hollow Knight" class="img-circular" style="margin: 0;" loading="lazy">
+                <div class="precio-box" data-precio-id="hollow-knight"></div>
+            </div>
+
+            <article>
+                <h3><i class="fa-brands fa-youtube"></i> Tráiler Oficial</h3>
+                <button type="button" class="btn-secondary btn-mini btn-trailer" data-video="video-hollow-knight" style="margin: 0 0 12px;">Ocultar tráiler</button>
+                <div id="video-hollow-knight">
+                <iframe
+                    src="https://www.youtube.com/embed/UAO2urG23S4"
+                    title="Hollow Knight - Official Release Trailer"
+                    loading="lazy"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    referrerpolicy="strict-origin-when-cross-origin"
+                    allowfullscreen>
+                </iframe>
+                </div>
+            </article>
+
+            <article>
+                <h3><i class="fa-solid fa-list"></i> Información del Juego</h3>
+                <ul>
+                    <li><i class="fa-solid fa-code"></i> <strong>Desarrollador:</strong> Team Cherry</li>
+                    <li><i class="fa-solid fa-tag"></i> <strong>Género:</strong> Metroidvania / Indie</li>
+                    <li><i class="fa-solid fa-display"></i> <strong>Plataformas:</strong> PC, Nintendo Switch, PlayStation 4, Xbox One</li>
+                    <li><i class="fa-solid fa-shield-halved"></i> <strong>Clasificación:</strong> ESRB E10+ (Everyone 10+)</li>
+                </ul>
+            </article>
+
+            <div class="hero-buttons" style="justify-content: flex-start;">
+                <a href="#inicio-fichas" class="btn-secondary"><i class="fa-solid fa-arrow-up"></i> Volver al índice</a>
+                <a href="listado.html" class="btn-secondary"><i class="fa-solid fa-store"></i> Volver a la tienda</a>
+            </div>
+        </section>
+
+        
+        <section id="ea-sports-fc-24">
+            <h2><i class="fa-solid fa-circle-info"></i> Ficha Técnica: EA SPORTS FC 24</h2>
+
+            <div class="hero-buttons" style="justify-content: flex-start; align-items: center; margin-bottom: 15px;">
+                <img src="img/ea sport 2024.jpeg" alt="Carátula de EA SPORTS FC 24" class="img-circular" style="margin: 0;" loading="lazy">
+                <div class="precio-box" data-precio-id="ea-sports-fc-24"></div>
+            </div>
+
+            <article>
+                <h3><i class="fa-brands fa-youtube"></i> Tráiler Oficial</h3>
+                <button type="button" class="btn-secondary btn-mini btn-trailer" data-video="video-ea-sports-fc-24" style="margin: 0 0 12px;">Ocultar tráiler</button>
+                <div id="video-ea-sports-fc-24">
+                <iframe
+                    src="https://www.youtube.com/embed/XhP3Xh4LMA8"
+                    title="EA SPORTS FC 24 - Official Gameplay Trailer"
+                    loading="lazy"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    referrerpolicy="strict-origin-when-cross-origin"
+                    allowfullscreen>
+                </iframe>
+                </div>
+            </article>
+
+            <article>
+                <h3><i class="fa-solid fa-list"></i> Información del Juego</h3>
+                <ul>
+                    <li><i class="fa-solid fa-code"></i> <strong>Desarrollador:</strong> EA Vancouver / EA Romania</li>
+                    <li><i class="fa-solid fa-tag"></i> <strong>Género:</strong> Deportes / Simulación</li>
+                    <li><i class="fa-solid fa-display"></i> <strong>Plataformas:</strong> PC, PS4/PS5, Xbox One/Series X, Switch</li>
+                    <li><i class="fa-solid fa-shield-halved"></i> <strong>Clasificación:</strong> ESRB E (Everyone)</li>
+                </ul>
+            </article>
+
+            <div class="hero-buttons" style="justify-content: flex-start;">
+                <a href="#inicio-fichas" class="btn-secondary"><i class="fa-solid fa-arrow-up"></i> Volver al índice</a>
+                <a href="listado.html" class="btn-secondary"><i class="fa-solid fa-store"></i> Volver a la tienda</a>
+            </div>
+        </section>
+
+       
+        <section id="gta-v">
+            <h2><i class="fa-solid fa-circle-info"></i> Ficha Técnica: Grand Theft Auto V</h2>
+
+            <div class="hero-buttons" style="justify-content: flex-start; align-items: center; margin-bottom: 15px;">
+                <img src="img/gta v.jpeg" alt="Carátula de Grand Theft Auto V" class="img-circular" style="margin: 0;" loading="lazy">
+                <div class="precio-box" data-precio-id="gta-v"></div>
+            </div>
+
+            <article>
+                <h3><i class="fa-brands fa-youtube"></i> Tráiler Oficial</h3>
+                <button type="button" class="btn-secondary btn-mini btn-trailer" data-video="video-gta-v" style="margin: 0 0 12px;">Ocultar tráiler</button>
+                <div id="video-gta-v">
+                <iframe
+                    src="https://www.youtube.com/embed/hvoD7ehZPcM"
+                    title="Grand Theft Auto V - Official Gameplay Trailer"
+                    loading="lazy"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    referrerpolicy="strict-origin-when-cross-origin"
+                    allowfullscreen>
+                </iframe>
+                </div>
+            </article>
+
+            <article>
+                <h3><i class="fa-solid fa-list"></i> Información del Juego</h3>
+                <ul>
+                    <li><i class="fa-solid fa-code"></i> <strong>Desarrollador:</strong> Rockstar North</li>
+                    <li><i class="fa-solid fa-tag"></i> <strong>Género:</strong> Mundo Abierto / Acción</li>
+                    <li><i class="fa-solid fa-display"></i> <strong>Plataformas:</strong> PC, PlayStation 4/5, Xbox One/Series X</li>
+                    <li><i class="fa-solid fa-shield-halved"></i> <strong>Clasificación:</strong> ESRB M (Mature 17+)</li>
+                </ul>
+            </article>
+
+            <div class="hero-buttons" style="justify-content: flex-start;">
+                <a href="#inicio-fichas" class="btn-secondary"><i class="fa-solid fa-arrow-up"></i> Volver al índice</a>
+                <a href="listado.html" class="btn-secondary"><i class="fa-solid fa-store"></i> Volver a la tienda</a>
+            </div>
+        </section>
+
+        <!-- Minecraft -->
+        <section id="minecraft">
+            <h2><i class="fa-solid fa-circle-info"></i> Ficha Técnica: Minecraft</h2>
+
+            <div class="hero-buttons" style="justify-content: flex-start; align-items: center; margin-bottom: 15px;">
+                <img src="img/micrefat.jpeg" alt="Carátula de Minecraft" class="img-circular" style="margin: 0;" loading="lazy">
+                <div class="precio-box" data-precio-id="minecraft"></div>
+            </div>
+
+            <article>
+                <h3><i class="fa-brands fa-youtube"></i> Tráiler Oficial</h3>
+                <button type="button" class="btn-secondary btn-mini btn-trailer" data-video="video-minecraft" style="margin: 0 0 12px;">Ocultar tráiler</button>
+                <div id="video-minecraft">
+                <iframe
+                    src="https://www.youtube.com/embed/MmB9b5njVbA"
+                    title="Minecraft - Official Trailer"
+                    loading="lazy"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    referrerpolicy="strict-origin-when-cross-origin"
+                    allowfullscreen>
+                </iframe>
+                </div>
+            </article>
+
+            <article>
+                <h3><i class="fa-solid fa-list"></i> Información del Juego</h3>
+                <ul>
+                    <li><i class="fa-solid fa-code"></i> <strong>Desarrollador:</strong> Mojang Studios</li>
+                    <li><i class="fa-solid fa-tag"></i> <strong>Género:</strong> Sandbox / Supervivencia</li>
+                    <li><i class="fa-solid fa-display"></i> <strong>Plataformas:</strong> PC, PlayStation, Xbox, Nintendo Switch</li>
+                    <li><i class="fa-solid fa-shield-halved"></i> <strong>Clasificación:</strong> ESRB E10+ (Everyone 10+)</li>
+                </ul>
+            </article>
+
+            <div class="hero-buttons" style="justify-content: flex-start;">
+                <a href="#inicio-fichas" class="btn-secondary"><i class="fa-solid fa-arrow-up"></i> Volver al índice</a>
+                <a href="listado.html" class="btn-secondary"><i class="fa-solid fa-store"></i> Volver a la tienda</a>
+            </div>
+        </section>
+
+        
+        <section id="resident-evil-4">
+            <h2><i class="fa-solid fa-circle-info"></i> Ficha Técnica: Resident Evil 4 Remake</h2>
+
+            <div class="hero-buttons" style="justify-content: flex-start; align-items: center; margin-bottom: 15px;">
+                <img src="img/resident 4 remake.jpeg" alt="Carátula de Resident Evil 4 Remake" class="img-circular" style="margin: 0;" loading="lazy">
+                <div class="precio-box" data-precio-id="resident-evil-4"></div>
+            </div>
+
+            <article>
+                <h3><i class="fa-brands fa-youtube"></i> Tráiler Oficial</h3>
+                <button type="button" class="btn-secondary btn-mini btn-trailer" data-video="video-resident-evil-4" style="margin: 0 0 12px;">Ocultar tráiler</button>
+                <div id="video-resident-evil-4">
+                <iframe
+                    src="https://www.youtube.com/embed/Id2EaldBaWw"
+                    title="Resident Evil 4 - Tráiler Oficial"
+                    loading="lazy"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    referrerpolicy="strict-origin-when-cross-origin"
+                    allowfullscreen>
+                </iframe>
+                </div>
+            </article>
+
+            <article>
+                <h3><i class="fa-solid fa-list"></i> Información del Juego</h3>
+                <ul>
+                    <li><i class="fa-solid fa-code"></i> <strong>Desarrollador:</strong> Capcom</li>
+                    <li><i class="fa-solid fa-tag"></i> <strong>Género:</strong> Survival Horror / Acción</li>
+                    <li><i class="fa-solid fa-display"></i> <strong>Plataformas:</strong> PC, PlayStation 4/5, Xbox Series X</li>
+                    <li><i class="fa-solid fa-shield-halved"></i> <strong>Clasificación:</strong> ESRB M (Mature 17+)</li>
+                </ul>
+            </article>
+
+            <div class="hero-buttons" style="justify-content: flex-start;">
+                <a href="#inicio-fichas" class="btn-secondary"><i class="fa-solid fa-arrow-up"></i> Volver al índice</a>
+                <a href="listado.html" class="btn-secondary"><i class="fa-solid fa-store"></i> Volver a la tienda</a>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 RIOD GAMES - Tienda de videojuegos (Proyecto Académico). Precios en soles (S/) con IGV incluido. Todos los derechos reservados.</p>
+    </footer>
+
+    <script src="JS/app.js"></script>
+
+</body>
+</html>

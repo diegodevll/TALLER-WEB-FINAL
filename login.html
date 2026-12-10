@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Inicia sesión en RIOD GAMES para entrar a la tienda de videojuegos.">
+    <title>RIOD GAMES - Iniciar sesión</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/acceso.css">
+    <script src="JS/acceso.js" defer></script>
+</head>
+<body>
+
+    <header>
+        <img src="img/logo.png" alt="Logo RIOD GAMES" class="header-logo">
+        <h1>RIOD GAMES</h1>
+    </header>
+
+    <main>
+
+        <div class="login-layout">
+
+            <!-- PANEL DE BIENVENIDA -->
+            <section class="login-info" aria-label="Beneficios de tu cuenta">
+                <h2><i class="fa-solid fa-gamepad"></i> Bienvenido a RIOD GAMES</h2>
+                <p>Inicia sesión para entrar a la tienda y comprar tus videojuegos favoritos.</p>
+
+                <ul class="login-beneficios">
+                    <li>
+                        <i class="fa-solid fa-store"></i>
+                        <span><strong>Toda la tienda</strong>
+                            <small>Juegos para PC, PlayStation, Xbox y Nintendo Switch.</small></span>
+                    </li>
+                    <li>
+                        <i class="fa-solid fa-tags"></i>
+                        <span><strong>Ofertas y precios en soles</strong>
+                            <small>Ves el precio final con IGV incluido y lo que ahorras.</small></span>
+                    </li>
+                    <li>
+                        <i class="fa-solid fa-cart-shopping"></i>
+                        <span><strong>Tu carrito te acompaña</strong>
+                            <small>Agrega juegos en cualquier página y paga cuando quieras.</small></span>
+                    </li>
+                    <li>
+                        <i class="fa-solid fa-shield-halved"></i>
+                        <span><strong>Sesión protegida</strong>
+                            <small>Se cierra sola a las 8 horas (7 días si marcas «Recordarme»).</small></span>
+                    </li>
+                </ul>
+            </section>
+
+            <!-- TARJETA DE INICIO DE SESIÓN -->
+            <section class="login-card">
+                <h2><i class="fa-solid fa-lock"></i> Iniciar sesión</h2>
+                <p>Ingresa tus datos para entrar a la tienda.</p>
+
+                <!-- Aviso que llena JavaScript: «Cerraste sesión…» o «Inicia sesión para continuar a…» -->
+                <p id="aviso-login" class="login-aviso oculto" role="status"></p>
+
+                <!--
+                    La contraseña NO tiene atributo name a propósito: así nunca viaja en la URL.
+                    JavaScript (JS/acceso.js) valida y redirige si las credenciales son correctas.
+                -->
+                <form id="form-login" action="index.html" method="get" autocomplete="on" novalidate>
+
+                    <!-- Usuario -->
+                    <label for="usuario"><i class="fa-solid fa-user"></i> Usuario o correo <span class="obligatorio">*</span></label>
+                    <input type="text" id="usuario" name="usuario" placeholder="Ej. gamer o gamer@riodgames.com"
+                           minlength="3" maxlength="50" autocomplete="username"
+                           aria-describedby="error-usuario" required>
+                    <small class="msg-error" id="error-usuario"></small>
+
+                    <!-- Contraseña -->
+                    <label for="clave"><i class="fa-solid fa-key"></i> Contraseña <span class="obligatorio">*</span></label>
+                    <input type="password" id="clave" placeholder="Tu contraseña"
+                           minlength="6" maxlength="30" autocomplete="current-password"
+                           aria-describedby="error-clave" required>
+                    <small class="msg-error" id="error-clave"></small>
+
+                    <!-- Mostrar contraseña -->
+                    <label for="mostrar-clave" class="opcion">
+                        <input type="checkbox" id="mostrar-clave">
+                        Mostrar contraseña
+                    </label>
+
+                    <!-- Recordarme -->
+                    <label for="recordarme" class="opcion">
+                        <input type="checkbox" id="recordarme" name="recordarme" value="si">
+                        Recordarme en este equipo
+                    </label>
+
+                    <!-- Mensaje general: «Usuario o contraseña incorrectos», intentos restantes o bloqueo -->
+                    <p class="msg-error" id="msg-login" role="alert"></p>
+
+                    <!-- Botones -->
+                    <div class="login-botones">
+                        <input type="submit" value="Ingresar" id="btnIngresar" class="btn-primary">
+                        <input type="reset" value="Limpiar" class="btn-secondary">
+                    </div>
+                </form>
+
+                <!-- Cuenta de prueba para Gamer -->
+                <details class="demo-cuentas">
+                    <summary>¿Primera vez? Usa una cuenta de prueba</summary>
+                    <p>Toca la cuenta para rellenar los campos y luego presiona «Ingresar».</p>
+                    <div class="demo-lista">
+                        <button type="button" class="btn-demo" data-demo data-usuario="gamer@riodgames.com" data-clave="riod2026">
+                            <i class="fa-solid fa-gamepad"></i> Gamer
+                        </button>
+                    </div>
+                </details>
+
+                <noscript>
+                    <p class="msg-error">Para iniciar sesión necesitas activar JavaScript en tu navegador.</p>
+                </noscript>
+            </section>
+
+        </div>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 RIOD GAMES - Tienda de videojuegos (Proyecto Académico). Precios en soles (S/) con IGV incluido. Todos los derechos reservados.</p>
+    </footer>
+
+</body>
+</html>

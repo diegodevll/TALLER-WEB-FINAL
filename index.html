@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="RIOD GAMES: tienda de videojuegos para PC, PlayStation, Xbox y Nintendo Switch con precios en soles, ofertas y carrito de compras.">
+    <title>RIOD GAMES - Tienda de Videojuegos</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="css/styles.css">
+    <script src="JS/acceso.js" defer></script>
+</head>
+<body>
+
+    <header>
+        <img src="img/logo.png" alt="Logo RIOD GAMES" class="header-logo">
+        <h1>RIOD GAMES</h1>
+    </header>
+
+    <!-- Barra móvil: menú ☰ + botón de carrito siempre visible -->
+    <div class="barra-movil">
+        <button type="button" class="hamburguesa" id="btnMenu" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu">☰</button>
+        <button type="button" class="btn-carrito btn-carrito-movil" aria-label="Abrir carrito de compras">
+            <i class="fa-solid fa-cart-shopping"></i> <span class="carrito-cant oculto">0</span>
+        </button>
+    </div>
+
+    <nav class="menu" id="menu">
+        <a href="index.html" class="active">Inicio</a>
+        <a href="listado.html">Tienda</a>
+        <a href="detalle.html">Ficha Técnica</a>
+        <a href="nosotros.html">Nosotros</a>
+        <span id="usuario-activo"></span>
+        <a href="login.html?salio=1" id="btnSalir">Cerrar sesión</a>
+        <!-- Botón de compra en la barra de navegación -->
+        <button type="button" class="btn-carrito btn-carrito-nav" aria-label="Abrir carrito de compras">
+            <i class="fa-solid fa-cart-shopping"></i> Carrito
+            <span class="carrito-cant oculto">0</span>
+            <span class="carrito-total"></span>
+        </button>
+    </nav>
+
+    <main>
+
+        <section class="hero-animated-section">
+            <div class="hero-glass-card">
+                <h2>Tu tienda de videojuegos en línea</h2>
+
+                <div class="banner-container">
+                    <img src="img/banner.png" alt="Banner RIOD GAMES" class="banner-img">
+                </div>
+
+                <p>
+                    <strong>RIOD GAMES</strong> es la tienda donde encuentras los mejores títulos para PC, PlayStation, Xbox y Nintendo Switch, con precios en soles, ofertas todas las semanas y pago rápido desde tu carrito.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="listado.html" class="btn-comprar"><i class="fa-solid fa-cart-shopping"></i> Comprar ahora</a>
+                    <a href="listado.html?oferta=1" class="btn-secondary"><i class="fa-solid fa-percent"></i> Ver ofertas</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="platforms-bar-section">
+            <h3>Compra por Plataforma</h3>
+            <div class="platforms-grid">
+                <a href="listado.html?plataforma=PC" class="platform-card">
+                    <i class="fa-solid fa-desktop platform-icon-brand"></i>
+                    <span>PC</span>
+                </a>
+                <a href="listado.html?plataforma=PlayStation" class="platform-card">
+                    <i class="fa-brands fa-playstation platform-icon-brand"></i>
+                    <span>PlayStation</span>
+                </a>
+                <a href="listado.html?plataforma=Xbox" class="platform-card">
+                    <i class="fa-brands fa-xbox platform-icon-brand"></i>
+                    <span>Xbox</span>
+                </a>
+                <a href="listado.html?plataforma=Nintendo" class="platform-card">
+                    <i class="fa-solid fa-gamepad platform-icon-brand"></i>
+                    <span>Nintendo Switch</span>
+                </a>
+                <a href="listado.html?oferta=1" class="platform-card">
+                    <i class="fa-solid fa-tags platform-icon-brand"></i>
+                    <span>Ofertas</span>
+                </a>
+            </div>
+        </section>
+
+        <section>
+            <h3><i class="fa-solid fa-hand"></i> Interactúa con RIOD GAMES</h3>
+            <div class="grid-caracteristicas">
+                <article class="card-feature">
+                    <div class="card-icon"><i class="fa-solid fa-comment"></i></div>
+                    <h4>Salúdanos</h4>
+                    <p id="saludo">Presiona el botón y cuéntanos cómo te llamas.</p>
+                    <p style="margin-top: 12px;">
+                        <button type="button" class="btn-primary" id="btnSaludar"><i class="fa-solid fa-hand"></i> Saludar</button>
+                    </p>
+                </article>
+                <article class="card-feature">
+                    <div class="card-icon"><i class="fa-solid fa-wallet"></i></div>
+                    <h4>Calcula tu presupuesto</h4>
+                    <p id="resultado-presupuesto">Dinos cuántos soles quieres gastar y te mostramos cuántos juegos te llevas.</p>
+                    <p style="margin-top: 12px;">
+                        <button type="button" class="btn-primary" id="btnPresupuesto"><i class="fa-solid fa-calculator"></i> Calcular</button>
+                    </p>
+                </article>
+                <article class="card-feature">
+                    <div class="card-icon"><i class="fa-solid fa-lightbulb"></i></div>
+                    <h4>Consejo de compra</h4>
+                    <p id="consejo-texto">Presiona el botón para recibir un consejo al azar.</p>
+                    <p style="margin-top: 12px;">
+                        <button type="button" class="btn-secondary" id="btnConsejo"><i class="fa-solid fa-dice"></i> Mostrar consejo</button>
+                    </p>
+                </article>
+            </div>
+        </section>
+
+        <section>
+            <h3>Compra en 3 pasos</h3>
+            <p>Llevarte tu próximo juego es más fácil de lo que parece:</p>
+
+            <div class="grid-caracteristicas">
+                <a href="listado.html#catalogo" class="card-feature card-link">
+                    <div class="card-icon"><i class="fa-solid fa-magnifying-glass"></i></div>
+                    <h4>1. Elige</h4>
+                    <p>Busca en la tienda por título, plataforma o precio y revisa la ficha técnica.</p>
+                    <span class="card-link-cta">Ir a buscar <i class="fa-solid fa-arrow-right"></i></span>
+                </a>
+                <a href="listado.html#tabla-juegos" class="card-feature card-link">
+                    <div class="card-icon"><i class="fa-solid fa-cart-plus"></i></div>
+                    <h4>2. Agrega al carrito</h4>
+                    <p>Pulsa el botón Comprar. Tu carrito te acompaña en todas las páginas.</p>
+                    <span class="card-link-cta">Ver juegos y comprar <i class="fa-solid fa-arrow-right"></i></span>
+                </a>
+                <a href="carrito.html" class="card-feature card-link">
+                    <div class="card-icon"><i class="fa-solid fa-credit-card"></i></div>
+                    <h4>3. Paga y juega</h4>
+                    <p>Elige tu método de pago, confirma el pedido y recibe tus claves por correo.</p>
+                    <span class="card-link-cta">Ir a pagar <i class="fa-solid fa-arrow-right"></i></span>
+                </a>
+            </div>
+        </section>
+
+        <section>
+            <h3>¿Por qué comprar en RIOD GAMES?</h3>
+            <p>Todo lo que necesitas para comprar tus videojuegos en un solo lugar:</p>
+
+            <div class="grid-caracteristicas">
+                <article class="card-feature">
+                    <div class="card-icon"><i class="fa-solid fa-gamepad"></i></div>
+                    <h4>Todas las plataformas</h4>
+                    <p>Títulos para PC, PlayStation, Xbox y Nintendo Switch en una sola tienda.</p>
+                </article>
+                <article class="card-feature">
+                    <div class="card-icon"><i class="fa-solid fa-coins"></i></div>
+                    <h4>Precios en soles</h4>
+                    <p>Ves el precio final con IGV incluido y el ahorro de cada oferta.</p>
+                </article>
+                <article class="card-feature">
+                    <div class="card-icon"><i class="fa-solid fa-magnifying-glass"></i></div>
+                    <h4>Fichas Técnicas</h4>
+                    <p>Revisa datos clave, plataformas disponibles, clasificación ESRB y tráileres oficiales integrados.</p>
+                </article>
+                <article class="card-feature">
+                    <div class="card-icon"><i class="fa-solid fa-wallet"></i></div>
+                    <h4>Pago flexible</h4>
+                    <p>Paga con tarjeta, Yape, Plin o PagoEfectivo y usa el cupón RIOD10 para un 10% extra.</p>
+                </article>
+            </div>
+        </section>
+
+        <section>
+            <h3>Juegos Destacados</h3>
+            <p>Un adelanto de lo que encontrarás en la tienda:</p>
+
+            <div class="grid-caracteristicas">
+                <article class="card-feature" style="text-align: center;">
+                    <img src="img/Cyberpunk_2077.png" alt="Cyberpunk 2077" class="img-circular">
+                    <h4 style="margin-top: 12px;">Cyberpunk 2077</h4>
+                    <p>RPG / Acción</p>
+                    <div class="precio-box" data-precio-id="cyberpunk-2077"></div>
+                    <p style="margin-top: 10px;"><a href="detalle.html#cyberpunk-2077" class="btn-tabla">Ver Ficha Técnica</a></p>
+                </article>
+                <article class="card-feature" style="text-align: center;">
+                    <img src="img/zelda.png" alt="The Legend of Zelda: Tears of the Kingdom" class="img-circular">
+                    <h4 style="margin-top: 12px;">Zelda: Tears of the Kingdom</h4>
+                    <p>Aventura / Acción</p>
+                    <div class="precio-box" data-precio-id="zelda"></div>
+                    <p style="margin-top: 10px;"><a href="detalle.html#zelda" class="btn-tabla">Ver Ficha Técnica</a></p>
+                </article>
+                <article class="card-feature" style="text-align: center;">
+                    <img src="img/eldenring.png" alt="Elden Ring" class="img-circular">
+                    <h4 style="margin-top: 12px;">Elden Ring</h4>
+                    <p>Soulslike / RPG</p>
+                    <div class="precio-box" data-precio-id="elden-ring"></div>
+                    <p style="margin-top: 10px;"><a href="detalle.html#elden-ring" class="btn-tabla">Ver Ficha Técnica</a></p>
+                </article>
+            </div>
+        </section>
+
+        <section class="platforms-bar-section">
+            <h3>¿Listo para tu próximo juego?</h3>
+            <p>Explora toda la tienda, aprovecha las ofertas y arma tu carrito.</p>
+            <div class="hero-buttons">
+                <a href="listado.html" class="btn-comprar"><i class="fa-solid fa-cart-shopping"></i> Ir a la tienda</a>
+                <a href="nosotros.html" class="btn-secondary"><i class="fa-solid fa-users"></i> Conoce al equipo</a>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 RIOD GAMES - Tienda de videojuegos (Proyecto Académico). Precios en soles (S/) con IGV incluido. Todos los derechos reservados.</p>
+    </footer>
+
+    <script src="JS/app.js"></script>
+
+</body>
+</html>

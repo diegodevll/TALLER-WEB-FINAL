@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Carrito de compras de RIOD GAMES: revisa tus juegos, aplica un cupón y finaliza tu pedido.">
+    <title>RIOD GAMES - Carrito de Compras</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+    <header>
+        <img src="img/logo.png" alt="Logo RIOD GAMES" class="header-logo">
+        <h1>RIOD GAMES</h1>
+    </header>
+
+    <!-- Barra móvil: menú ☰ + botón de carrito siempre visible -->
+    <div class="barra-movil">
+        <button type="button" class="hamburguesa" id="btnMenu" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu">☰</button>
+        <button type="button" class="btn-carrito btn-carrito-movil" aria-label="Abrir carrito de compras">
+            <i class="fa-solid fa-cart-shopping"></i> <span class="carrito-cant oculto">0</span>
+        </button>
+    </div>
+
+    <nav class="menu" id="menu">
+        <a href="index.html">Inicio</a>
+        <a href="listado.html">Tienda</a>
+        <a href="detalle.html">Ficha Técnica</a>
+        <a href="nosotros.html">Nosotros</a>
+        <!-- Botón de compra en la barra de navegación -->
+        <button type="button" class="btn-carrito btn-carrito-nav" aria-label="Abrir carrito de compras">
+            <i class="fa-solid fa-cart-shopping"></i> Carrito
+            <span class="carrito-cant oculto">0</span>
+            <span class="carrito-total"></span>
+        </button>
+    </nav>
+
+    <main>
+
+        <section>
+            <h2><i class="fa-solid fa-cart-shopping"></i> Tu Carrito de Compras</h2>
+            <p>Revisa tus juegos, ajusta las cantidades y finaliza tu pedido. Los precios incluyen IGV.</p>
+        </section>
+
+        <section>
+            <h3><i class="fa-solid fa-list"></i> Juegos en tu carrito</h3>
+
+            <div class="table-container" id="carrito-tabla">
+                <table>
+                    <caption>Juegos agregados a tu carrito</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Carátula</th>
+                            <th scope="col">Juego</th>
+                            <th scope="col">Precio</th>
+                            <th scope="col">Cantidad</th>
+                            <th scope="col">Subtotal</th>
+                            <th scope="col">Quitar</th>
+                        </tr>
+                    </thead>
+                    <tbody id="cuerpo-carrito"></tbody>
+                </table>
+            </div>
+
+            <div id="carrito-vacio" class="mensaje-vacio">
+                <p>Tu carrito está vacío.</p>
+                <p style="margin-top: 15px;"><a href="listado.html" class="btn-comprar"><i class="fa-solid fa-store"></i> Ir a la tienda</a></p>
+            </div>
+
+            <div class="hero-buttons" style="justify-content: flex-start;">
+                <a href="listado.html" class="btn-secondary"><i class="fa-solid fa-arrow-left"></i> Seguir comprando</a>
+                <button type="button" class="btn-secondary" id="btnVaciarCarrito"><i class="fa-solid fa-trash"></i> Vaciar carrito</button>
+            </div>
+        </section>
+
+        <section id="carrito-resumen">
+            <h3><i class="fa-solid fa-receipt"></i> Resumen del pedido</h3>
+
+            <label for="cupon">¿Tienes un cupón?</label>
+            <div style="display: flex; gap: 10px;">
+                <input type="text" id="cupon" placeholder="Ej. RIOD10" maxlength="20" aria-describedby="msg-cupon" autocomplete="off">
+                <button type="button" class="btn-secondary" id="btnCupon">Aplicar</button>
+            </div>
+            <small id="msg-cupon" style="color: var(--text-muted);">Prueba con RIOD10 para un 10% de descuento.</small>
+
+            <div class="resumen-pedido">
+                <p><span>Juegos (<span id="res-unidades">0</span>)</span> <span id="res-regular">S/ 0.00</span></p>
+                <p><span>Descuento por ofertas</span> <span id="res-ofertas" class="ahorro">− S/ 0.00</span></p>
+                <p id="fila-cupon" class="oculto"><span>Cupón</span> <span id="res-cupon" class="ahorro">− S/ 0.00</span></p>
+                <p class="resumen-total"><span>Total a pagar</span> <strong id="res-total">S/ 0.00</strong></p>
+            </div>
+        </section>
+
+        <section id="carrito-pago">
+            <h3><i class="fa-solid fa-credit-card"></i> Datos para finalizar la compra</h3>
+            <p>Los campos marcados con <span style="color: var(--primary-active); font-weight: bold;">*</span> son obligatorios.</p>
+
+            <form id="form-pedido" action="#" method="get" autocomplete="off" novalidate>
+
+                <fieldset style="border: 1px solid var(--border-color); border-radius: 8px; padding: 15px; margin-bottom: 15px;">
+                    <legend style="color: var(--primary); font-weight: bold; padding: 0 8px;">
+                        <i class="fa-solid fa-user"></i> Datos del comprador
+                    </legend>
+
+                    <label for="nombre">Nombre completo <span style="color: var(--primary-active);">*</span></label>
+                    <input type="text" id="nombre" name="nombre" placeholder="Ej. Diego Janampa" minlength="2" maxlength="60" required>
+                    <small id="contador-nombre" style="color: var(--primary);">0/60 caracteres</small>
+                    <small class="msg-error" id="error-nombre"></small>
+
+                    <label for="email">Correo electrónico <span style="color: var(--primary-active);">*</span></label>
+                    <input type="email" id="email" name="email" placeholder="nombre@correo.com" aria-describedby="ayuda-email" required>
+                    <small id="ayuda-email" style="color: var(--text-muted);">Aquí te enviaremos las claves de tus juegos.</small>
+                    <small class="msg-error" id="error-email"></small>
+                </fieldset>
+
+                <fieldset style="border: 1px solid var(--border-color); border-radius: 8px; padding: 15px; margin-bottom: 15px;">
+                    <legend style="color: var(--primary); font-weight: bold; padding: 0 8px;">
+                        <i class="fa-solid fa-wallet"></i> Método de pago
+                    </legend>
+
+                    <label for="metodo">Elige cómo pagar <span style="color: var(--primary-active);">*</span></label>
+                    <select id="metodo" name="metodo" required>
+                        <option value="" disabled selected>-- Selecciona un método de pago --</option>
+                        <option value="tarjeta">Tarjeta de crédito / débito</option>
+                        <option value="yape">Yape</option>
+                        <option value="plin">Plin</option>
+                        <option value="pagoefectivo">PagoEfectivo</option>
+                    </select>
+                    <small id="msg-metodo" style="color: var(--primary);"></small>
+                    <small class="msg-error" id="error-metodo"></small>
+
+                    <label for="terminos" class="etiqueta-check" style="margin-top: 15px;">
+                        <input type="checkbox" id="terminos" name="terminos" value="si">
+                        Acepto los términos de compra <span style="color: var(--primary-active);">*</span>
+                    </label>
+                    <small class="msg-error" id="error-terminos"></small>
+                </fieldset>
+
+                <p class="resumen-total" style="margin-bottom: 10px;"><span>Total a pagar</span> <strong id="pago-total">S/ 0.00</strong></p>
+                <p id="msg-pedido" class="msg-error"></p>
+
+                <div style="display: flex; gap: 10px; margin-top: 10px;">
+                    <button type="submit" class="btn-comprar" style="flex: 2;"><i class="fa-solid fa-lock"></i> Confirmar pedido</button>
+                    <input type="reset" value="Limpiar Formulario" class="btn-secondary" style="flex: 1; text-align: center;">
+                </div>
+                <small style="color: var(--text-muted); margin-top: 10px;">Prototipo académico: no se realiza ningún cobro real ni se guardan datos de pago.</small>
+            </form>
+        </section>
+
+    </main>
+
+    <dialog class="ventana" id="ventana" aria-labelledby="tituloVentana">
+        <div class="contenido">
+            <button type="button" class="cerrar" data-cerrar aria-label="Cerrar ventana">✕</button>
+            <h3 id="tituloVentana">Título</h3>
+            <div id="cuerpoVentana"></div>
+            <div class="hero-buttons" style="justify-content: flex-start;">
+                <button type="button" class="btn-primary" data-cerrar>Entendido</button>
+                <a href="listado.html" class="btn-secondary">Seguir comprando</a>
+            </div>
+        </div>
+    </dialog>
+
+    <footer>
+        <p>&copy; 2026 RIOD GAMES - Tienda de videojuegos (Proyecto Académico). Precios en soles (S/) con IGV incluido. Todos los derechos reservados.</p>
+    </footer>
+
+    <script src="JS/app.js"></script>
+
+</body>
+</html>

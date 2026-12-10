@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Tienda de videojuegos de RIOD GAMES: compara precios, filtra por plataforma, aprovecha ofertas y agrega tus juegos al carrito.">
+    <title>RIOD GAMES - Tienda de Videojuegos</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+    <header>
+        <img src="img/logo.png" alt="Logo RIOD GAMES" class="header-logo">
+        <h1>RIOD GAMES</h1>
+    </header>
+
+    <!-- Barra móvil: menú ☰ + botón de carrito siempre visible -->
+    <div class="barra-movil">
+        <button type="button" class="hamburguesa" id="btnMenu" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu">☰</button>
+        <button type="button" class="btn-carrito btn-carrito-movil" aria-label="Abrir carrito de compras">
+            <i class="fa-solid fa-cart-shopping"></i> <span class="carrito-cant oculto">0</span>
+        </button>
+    </div>
+
+    <nav class="menu" id="menu">
+        <a href="index.html">Inicio</a>
+        <a href="listado.html" class="active">Tienda</a>
+        <a href="detalle.html">Ficha Técnica</a>
+        <a href="nosotros.html">Nosotros</a>
+        <!-- Botón de compra en la barra de navegación -->
+        <button type="button" class="btn-carrito btn-carrito-nav" aria-label="Abrir carrito de compras">
+            <i class="fa-solid fa-cart-shopping"></i> Carrito
+            <span class="carrito-cant oculto">0</span>
+            <span class="carrito-total"></span>
+        </button>
+    </nav>
+
+    <main>
+
+        <section>
+            <h2><i class="fa-solid fa-store"></i> Tienda de Videojuegos</h2>
+            <p>Explora los títulos disponibles, compara precios y agrega tus juegos favoritos al carrito.</p>
+            <p style="margin-top: 15px;">
+                <button type="button" class="btn-comprar" data-abrir-carrito><i class="fa-solid fa-cart-shopping"></i> Ver mi carrito</button>
+            </p>
+        </section>
+
+        <section class="platforms-bar-section">
+            <h3>Resumen de la Tienda</h3>
+            <div class="platforms-grid">
+                <div class="platform-card">
+                    <i class="fa-solid fa-gamepad platform-icon-brand"></i>
+                    <span><span id="total-juegos">10</span> Juegos disponibles</span>
+                </div>
+                <div class="platform-card">
+                    <i class="fa-solid fa-percent platform-icon-brand"></i>
+                    <span><span id="total-ofertas">4</span> En oferta</span>
+                </div>
+                <div class="platform-card">
+                    <i class="fa-solid fa-coins platform-icon-brand"></i>
+                    <span>Desde <span id="precio-minimo">S/ 54.90</span></span>
+                </div>
+                <div class="platform-card">
+                    <i class="fa-solid fa-display platform-icon-brand"></i>
+                    <span><span id="total-plataformas">4</span> Plataformas</span>
+                </div>
+            </div>
+            <p id="info-plataformas" style="margin-top: 12px;"></p>
+            <p id="info-barato"></p>
+        </section>
+
+        <section id="catalogo">
+            <h3>Catálogo y Precios</h3>
+
+            <div class="filtros">
+                <div>
+                    <label for="buscador"><i class="fa-solid fa-magnifying-glass"></i> Buscar por título</label>
+                    <input type="text" id="buscador" placeholder="Ej. Elden">
+                </div>
+                <div>
+                    <label for="filtro-plataforma"><i class="fa-solid fa-filter"></i> Plataforma</label>
+                    <select id="filtro-plataforma">
+                        <option value="todas">Todas</option>
+                        <option value="PC">PC</option>
+                        <option value="PlayStation">PlayStation</option>
+                        <option value="Xbox">Xbox</option>
+                        <option value="Nintendo">Nintendo Switch</option>
+                    </select>
+                </div>
+                <div>
+                    <label for="filtro-orden"><i class="fa-solid fa-arrow-down-wide-short"></i> Ordenar por</label>
+                    <select id="filtro-orden">
+                        <option value="defecto">Destacados</option>
+                        <option value="menor">Precio: menor a mayor</option>
+                        <option value="mayor">Precio: mayor a menor</option>
+                        <option value="az">Título: A - Z</option>
+                    </select>
+                </div>
+                <div style="flex: 0 0 auto; min-width: 0;">
+                    <label for="filtro-ofertas" class="etiqueta-check">
+                        <input type="checkbox" id="filtro-ofertas"> Solo ofertas
+                    </label>
+                </div>
+                <div style="flex: 0 0 auto; min-width: 0;">
+                    <button type="button" class="btn-secondary" id="btnLimpiarFiltros"><i class="fa-solid fa-eraser"></i> Limpiar</button>
+                </div>
+            </div>
+            <p id="contador-resultados" style="color: var(--primary); font-weight: bold;"></p>
+
+            <div class="table-container">
+                <table id="tabla-juegos">
+                    <caption>Videojuegos a la venta en RIOD GAMES (precios en soles, IGV incluido)</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Carátula</th>
+                            <th scope="col">Título</th>
+                            <th scope="col"><i class="fa-solid fa-display"></i> Plataforma</th>
+                            <th scope="col"><i class="fa-solid fa-tag"></i> Género</th>
+                            <th scope="col"><i class="fa-solid fa-coins"></i> Precio</th>
+                            <th scope="col">Comprar</th>
+                        </tr>
+                    </thead>
+                    <tbody id="cuerpo-tabla">
+
+                    </tbody>
+                </table>
+            </div>
+            <p id="sin-resultados" class="mensaje-vacio oculto">No se encontraron juegos con esos filtros.</p>
+        </section>
+
+        <section>
+            <h3>Formas de pago</h3>
+            <div class="grid-estados">
+                <a href="carrito.html?metodo=tarjeta#carrito-pago" class="status-badge card-link status-progreso">
+                    <strong><i class="fa-solid fa-credit-card"></i> Tarjeta</strong>
+                    <span>Visa, Mastercard y American Express.</span>
+                    <span class="card-link-cta">Pagar con este método <i class="fa-solid fa-arrow-right"></i></span>
+                </a>
+                <a href="carrito.html?metodo=yape#carrito-pago" class="status-badge card-link status-completado">
+                    <strong><i class="fa-solid fa-mobile-screen-button"></i> Yape y Plin</strong>
+                    <span>Paga escaneando un código QR desde tu celular.</span>
+                    <span class="card-link-cta">Pagar con este método <i class="fa-solid fa-arrow-right"></i></span>
+                </a>
+                <a href="carrito.html?metodo=pagoefectivo#carrito-pago" class="status-badge card-link status-backlog">
+                    <strong><i class="fa-solid fa-money-bill-wave"></i> PagoEfectivo</strong>
+                    <span>Genera un código y paga en agentes o bancas.</span>
+                    <span class="card-link-cta">Pagar con este método <i class="fa-solid fa-arrow-right"></i></span>
+                </a>
+            </div>
+        </section>
+
+    </main>
+
+    <dialog class="ventana" id="ventana" aria-labelledby="tituloVentana">
+        <div class="contenido">
+            <button type="button" class="cerrar" data-cerrar aria-label="Cerrar ventana">✕</button>
+            <h3 id="tituloVentana">Título</h3>
+            <div id="cuerpoVentana"></div>
+            <div class="hero-buttons" style="justify-content: flex-start;">
+                <a href="detalle.html" id="enlaceVentana" class="btn-primary"><i class="fa-solid fa-circle-info"></i> Ver ficha completa</a>
+                <button type="button" class="btn-secondary" data-cerrar>Cerrar</button>
+            </div>
+        </div>
+    </dialog>
+
+    <footer>
+        <p>&copy; 2026 RIOD GAMES - Tienda de videojuegos (Proyecto Académico). Precios en soles (S/) con IGV incluido. Todos los derechos reservados.</p>
+    </footer>
+
+    <script src="JS/app.js"></script>
+
+</body>
+</html>
