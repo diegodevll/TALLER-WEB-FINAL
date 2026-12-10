@@ -7,6 +7,9 @@
     <title>RIOD GAMES - Carrito de Compras</title>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
     <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/acceso.css">
+    <script src="JS/acceso.js" defer></script>
+    <script src="JS/app.js" defer></script>
 </head>
 <body>
 
@@ -28,6 +31,8 @@
         <a href="listado.html">Tienda</a>
         <a href="detalle.html">Ficha Técnica</a>
         <a href="nosotros.html">Nosotros</a>
+        <span id="usuario-activo" class="usuario-activo"></span>
+        <a href="login.html?salio=1" id="btnSalir">Cerrar sesión</a>
         <!-- Botón de compra en la barra de navegación -->
         <button type="button" class="btn-carrito btn-carrito-nav" aria-label="Abrir carrito de compras">
             <i class="fa-solid fa-cart-shopping"></i> Carrito
@@ -165,8 +170,6 @@
     <footer>
         <p>&copy; 2026 RIOD GAMES - Tienda de videojuegos (Proyecto Académico). Precios en soles (S/) con IGV incluido. Todos los derechos reservados.</p>
     </footer>
-
-    <script src="JS/app.js"></script>
 
 </body>
 </html>
