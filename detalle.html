@@ -7,6 +7,9 @@
     <title>RIOD GAMES - Ficha Técnica</title>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
     <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/acceso.css">
+    <script src="JS/acceso.js" defer></script>
+    <script src="JS/app.js" defer></script>
 </head>
 <body>
 
@@ -28,6 +31,8 @@
         <a href="listado.html">Tienda</a>
         <a href="detalle.html" class="active">Ficha Técnica</a>
         <a href="nosotros.html">Nosotros</a>
+        <span id="usuario-activo" class="usuario-activo"></span>
+        <a href="login.html?salio=1" id="btnSalir">Cerrar sesión</a>
         <!-- Botón de compra en la barra de navegación -->
         <button type="button" class="btn-carrito btn-carrito-nav" aria-label="Abrir carrito de compras">
             <i class="fa-solid fa-cart-shopping"></i> Carrito
@@ -38,7 +43,6 @@
 
     <main>
 
-        
         <section id="inicio-fichas" class="platforms-bar-section">
             <h2><i class="fa-solid fa-book-open"></i> Fichas Técnicas y Precios</h2>
             <p>Elige un juego para ver su tráiler, su precio y toda su información, y agrégalo a tu carrito.</p>
@@ -99,14 +103,14 @@
                 <h3><i class="fa-brands fa-youtube"></i> Tráiler Oficial</h3>
                 <button type="button" class="btn-secondary btn-mini btn-trailer" data-video="video-cyberpunk-2077" style="margin: 0 0 12px;">Ocultar tráiler</button>
                 <div id="video-cyberpunk-2077">
-                <iframe
-                    src="https://www.youtube.com/embed/8X2kIfS6fb8"
-                    title="Cyberpunk 2077 — Official E3 2018 Trailer"
-                    loading="lazy"
-                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                    referrerpolicy="strict-origin-when-cross-origin"
-                    allowfullscreen>
-                </iframe>
+                    <iframe
+                        src="https://www.youtube.com/embed/8X2kIfS6fb8"
+                        title="Cyberpunk 2077 — Official E3 2018 Trailer"
+                        loading="lazy"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                        referrerpolicy="strict-origin-when-cross-origin"
+                        allowfullscreen>
+                    </iframe>
                 </div>
             </article>
 
@@ -126,7 +130,7 @@
             </div>
         </section>
 
-        
+        <!-- Zelda: Tears of the Kingdom -->
         <section id="zelda">
             <h2><i class="fa-solid fa-circle-info"></i> Ficha Técnica: The Legend of Zelda: Tears of the Kingdom</h2>
 
@@ -139,14 +143,14 @@
                 <h3><i class="fa-brands fa-youtube"></i> Tráiler Oficial</h3>
                 <button type="button" class="btn-secondary btn-mini btn-trailer" data-video="video-zelda" style="margin: 0 0 12px;">Ocultar tráiler</button>
                 <div id="video-zelda">
-                <iframe
-                    src="https://www.youtube.com/embed/Le89miKbEn4"
-                    title="The Legend of Zelda: Tears of the Kingdom - Official Trailer"
-                    loading="lazy"
-                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                    referrerpolicy="strict-origin-when-cross-origin"
-                    allowfullscreen>
-                </iframe>
+                    <iframe
+                        src="https://www.youtube.com/embed/Le89miKbEn4"
+                        title="The Legend of Zelda: Tears of the Kingdom - Official Trailer"
+                        loading="lazy"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                        referrerpolicy="strict-origin-when-cross-origin"
+                        allowfullscreen>
+                    </iframe>
                 </div>
             </article>
 
@@ -166,7 +170,7 @@
             </div>
         </section>
 
-       
+        <!-- Elden Ring -->
         <section id="elden-ring">
             <h2><i class="fa-solid fa-circle-info"></i> Ficha Técnica: Elden Ring</h2>
 
@@ -179,14 +183,14 @@
                 <h3><i class="fa-brands fa-youtube"></i> Tráiler Oficial</h3>
                 <button type="button" class="btn-secondary btn-mini btn-trailer" data-video="video-elden-ring" style="margin: 0 0 12px;">Ocultar tráiler</button>
                 <div id="video-elden-ring">
-                <iframe
-                    src="https://www.youtube.com/embed/E3Huy2cdih0"
-                    title="Elden Ring - Official Gameplay Trailer"
-                    loading="lazy"
-                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                    referrerpolicy="strict-origin-when-cross-origin"
-                    allowfullscreen>
-                </iframe>
+                    <iframe
+                        src="https://www.youtube.com/embed/E3Huy2cdih0"
+                        title="Elden Ring - Official Gameplay Trailer"
+                        loading="lazy"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                        referrerpolicy="strict-origin-when-cross-origin"
+                        allowfullscreen>
+                    </iframe>
                 </div>
             </article>
 
@@ -206,7 +210,7 @@
             </div>
         </section>
 
-        
+        <!-- God of War Ragnarök -->
         <section id="god-of-war">
             <h2><i class="fa-solid fa-circle-info"></i> Ficha Técnica: God of War Ragnarök</h2>
 
@@ -219,14 +223,14 @@
                 <h3><i class="fa-brands fa-youtube"></i> Tráiler Oficial</h3>
                 <button type="button" class="btn-secondary btn-mini btn-trailer" data-video="video-god-of-war" style="margin: 0 0 12px;">Ocultar tráiler</button>
                 <div id="video-god-of-war">
-                <iframe
-                    src="https://www.youtube.com/embed/hfJ4Km46A-0"
-                    title="God of War Ragnarök - Official Story Trailer"
-                    loading="lazy"
-                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                    referrerpolicy="strict-origin-when-cross-origin"
-                    allowfullscreen>
-                </iframe>
+                    <iframe
+                        src="https://www.youtube.com/embed/hfJ4Km46A-0"
+                        title="God of War Ragnarök - Official Story Trailer"
+                        loading="lazy"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                        referrerpolicy="strict-origin-when-cross-origin"
+                        allowfullscreen>
+                    </iframe>
                 </div>
             </article>
 
@@ -246,7 +250,7 @@
             </div>
         </section>
 
-        
+        <!-- Red Dead Redemption 2 -->
         <section id="red-dead-redemption-2">
             <h2><i class="fa-solid fa-circle-info"></i> Ficha Técnica: Red Dead Redemption 2</h2>
 
@@ -259,14 +263,14 @@
                 <h3><i class="fa-brands fa-youtube"></i> Tráiler Oficial</h3>
                 <button type="button" class="btn-secondary btn-mini btn-trailer" data-video="video-red-dead-redemption-2" style="margin: 0 0 12px;">Ocultar tráiler</button>
                 <div id="video-red-dead-redemption-2">
-                <iframe
-                    src="https://www.youtube.com/embed/gmA6MrX81z4"
-                    title="Red Dead Redemption 2 - Official Launch Trailer"
-                    loading="lazy"
-                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                    referrerpolicy="strict-origin-when-cross-origin"
-                    allowfullscreen>
-                </iframe>
+                    <iframe
+                        src="https://www.youtube.com/embed/gmA6MrX81z4"
+                        title="Red Dead Redemption 2 - Official Launch Trailer"
+                        loading="lazy"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                        referrerpolicy="strict-origin-when-cross-origin"
+                        allowfullscreen>
+                    </iframe>
                 </div>
             </article>
 
@@ -286,7 +290,7 @@
             </div>
         </section>
 
-        
+        <!-- Hollow Knight -->
         <section id="hollow-knight">
             <h2><i class="fa-solid fa-circle-info"></i> Ficha Técnica: Hollow Knight</h2>
 
@@ -299,14 +303,14 @@
                 <h3><i class="fa-brands fa-youtube"></i> Tráiler Oficial</h3>
                 <button type="button" class="btn-secondary btn-mini btn-trailer" data-video="video-hollow-knight" style="margin: 0 0 12px;">Ocultar tráiler</button>
                 <div id="video-hollow-knight">
-                <iframe
-                    src="https://www.youtube.com/embed/UAO2urG23S4"
-                    title="Hollow Knight - Official Release Trailer"
-                    loading="lazy"
-                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                    referrerpolicy="strict-origin-when-cross-origin"
-                    allowfullscreen>
-                </iframe>
+                    <iframe
+                        src="https://www.youtube.com/embed/UAO2urG23S4"
+                        title="Hollow Knight - Official Release Trailer"
+                        loading="lazy"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                        referrerpolicy="strict-origin-when-cross-origin"
+                        allowfullscreen>
+                    </iframe>
                 </div>
             </article>
 
@@ -326,7 +330,7 @@
             </div>
         </section>
 
-        
+        <!-- EA SPORTS FC 24 -->
         <section id="ea-sports-fc-24">
             <h2><i class="fa-solid fa-circle-info"></i> Ficha Técnica: EA SPORTS FC 24</h2>
 
@@ -339,14 +343,14 @@
                 <h3><i class="fa-brands fa-youtube"></i> Tráiler Oficial</h3>
                 <button type="button" class="btn-secondary btn-mini btn-trailer" data-video="video-ea-sports-fc-24" style="margin: 0 0 12px;">Ocultar tráiler</button>
                 <div id="video-ea-sports-fc-24">
-                <iframe
-                    src="https://www.youtube.com/embed/XhP3Xh4LMA8"
-                    title="EA SPORTS FC 24 - Official Gameplay Trailer"
-                    loading="lazy"
-                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                    referrerpolicy="strict-origin-when-cross-origin"
-                    allowfullscreen>
-                </iframe>
+                    <iframe
+                        src="https://www.youtube.com/embed/XhP3Xh4LMA8"
+                        title="EA SPORTS FC 24 - Official Gameplay Trailer"
+                        loading="lazy"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                        referrerpolicy="strict-origin-when-cross-origin"
+                        allowfullscreen>
+                    </iframe>
                 </div>
             </article>
 
@@ -366,7 +370,7 @@
             </div>
         </section>
 
-       
+        <!-- Grand Theft Auto V -->
         <section id="gta-v">
             <h2><i class="fa-solid fa-circle-info"></i> Ficha Técnica: Grand Theft Auto V</h2>
 
@@ -379,14 +383,14 @@
                 <h3><i class="fa-brands fa-youtube"></i> Tráiler Oficial</h3>
                 <button type="button" class="btn-secondary btn-mini btn-trailer" data-video="video-gta-v" style="margin: 0 0 12px;">Ocultar tráiler</button>
                 <div id="video-gta-v">
-                <iframe
-                    src="https://www.youtube.com/embed/hvoD7ehZPcM"
-                    title="Grand Theft Auto V - Official Gameplay Trailer"
-                    loading="lazy"
-                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                    referrerpolicy="strict-origin-when-cross-origin"
-                    allowfullscreen>
-                </iframe>
+                    <iframe
+                        src="https://www.youtube.com/embed/hvoD7ehZPcM"
+                        title="Grand Theft Auto V - Official Gameplay Trailer"
+                        loading="lazy"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                        referrerpolicy="strict-origin-when-cross-origin"
+                        allowfullscreen>
+                    </iframe>
                 </div>
             </article>
 
@@ -394,8 +398,8 @@
                 <h3><i class="fa-solid fa-list"></i> Información del Juego</h3>
                 <ul>
                     <li><i class="fa-solid fa-code"></i> <strong>Desarrollador:</strong> Rockstar North</li>
-                    <li><i class="fa-solid fa-tag"></i> <strong>Género:</strong> Mundo Abierto / Acción</li>
-                    <li><i class="fa-solid fa-display"></i> <strong>Plataformas:</strong> PC, PlayStation 4/5, Xbox One/Series X</li>
+                    <li><i class="fa-solid fa-tag"></i> <strong>Género:</strong> Acción / Mundo abierto</li>
+                    <li><i class="fa-solid fa-display"></i> <strong>Plataformas:</strong> PC, PS4/PS5, Xbox One/Series X</li>
                     <li><i class="fa-solid fa-shield-halved"></i> <strong>Clasificación:</strong> ESRB M (Mature 17+)</li>
                 </ul>
             </article>
@@ -416,26 +420,11 @@
             </div>
 
             <article>
-                <h3><i class="fa-brands fa-youtube"></i> Tráiler Oficial</h3>
-                <button type="button" class="btn-secondary btn-mini btn-trailer" data-video="video-minecraft" style="margin: 0 0 12px;">Ocultar tráiler</button>
-                <div id="video-minecraft">
-                <iframe
-                    src="https://www.youtube.com/embed/MmB9b5njVbA"
-                    title="Minecraft - Official Trailer"
-                    loading="lazy"
-                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                    referrerpolicy="strict-origin-when-cross-origin"
-                    allowfullscreen>
-                </iframe>
-                </div>
-            </article>
-
-            <article>
                 <h3><i class="fa-solid fa-list"></i> Información del Juego</h3>
                 <ul>
                     <li><i class="fa-solid fa-code"></i> <strong>Desarrollador:</strong> Mojang Studios</li>
-                    <li><i class="fa-solid fa-tag"></i> <strong>Género:</strong> Sandbox / Supervivencia</li>
-                    <li><i class="fa-solid fa-display"></i> <strong>Plataformas:</strong> PC, PlayStation, Xbox, Nintendo Switch</li>
+                    <li><i class="fa-solid fa-tag"></i> <strong>Género:</strong> Sandbox / Supervivencia / Aventura</li>
+                    <li><i class="fa-solid fa-display"></i> <strong>Plataformas:</strong> PC, Nintendo Switch, PS4/PS5, Xbox One/Series X</li>
                     <li><i class="fa-solid fa-shield-halved"></i> <strong>Clasificación:</strong> ESRB E10+ (Everyone 10+)</li>
                 </ul>
             </article>
@@ -446,7 +435,7 @@
             </div>
         </section>
 
-        
+        <!-- Resident Evil 4 Remake -->
         <section id="resident-evil-4">
             <h2><i class="fa-solid fa-circle-info"></i> Ficha Técnica: Resident Evil 4 Remake</h2>
 
@@ -456,26 +445,11 @@
             </div>
 
             <article>
-                <h3><i class="fa-brands fa-youtube"></i> Tráiler Oficial</h3>
-                <button type="button" class="btn-secondary btn-mini btn-trailer" data-video="video-resident-evil-4" style="margin: 0 0 12px;">Ocultar tráiler</button>
-                <div id="video-resident-evil-4">
-                <iframe
-                    src="https://www.youtube.com/embed/Id2EaldBaWw"
-                    title="Resident Evil 4 - Tráiler Oficial"
-                    loading="lazy"
-                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                    referrerpolicy="strict-origin-when-cross-origin"
-                    allowfullscreen>
-                </iframe>
-                </div>
-            </article>
-
-            <article>
                 <h3><i class="fa-solid fa-list"></i> Información del Juego</h3>
                 <ul>
                     <li><i class="fa-solid fa-code"></i> <strong>Desarrollador:</strong> Capcom</li>
                     <li><i class="fa-solid fa-tag"></i> <strong>Género:</strong> Survival Horror / Acción</li>
-                    <li><i class="fa-solid fa-display"></i> <strong>Plataformas:</strong> PC, PlayStation 4/5, Xbox Series X</li>
+                    <li><i class="fa-solid fa-display"></i> <strong>Plataformas:</strong> PC, PlayStation 4, PlayStation 5, Xbox Series X</li>
                     <li><i class="fa-solid fa-shield-halved"></i> <strong>Clasificación:</strong> ESRB M (Mature 17+)</li>
                 </ul>
             </article>
@@ -491,8 +465,6 @@
     <footer>
         <p>&copy; 2026 RIOD GAMES - Tienda de videojuegos (Proyecto Académico). Precios en soles (S/) con IGV incluido. Todos los derechos reservados.</p>
     </footer>
-
-    <script src="JS/app.js"></script>
 
 </body>
 </html>
